@@ -13,13 +13,13 @@ payment link.
 Clients that support remote MCP servers with OAuth can connect directly:
 
 ```
-https://fortrip.ai/api/mcp
+https://mcp.fortrip.ai/
 ```
 
 Sign in to Fortrip in the browser when the client asks. In Claude Code:
 
 ```bash
-claude mcp add --transport http fortrip https://fortrip.ai/api/mcp
+claude mcp add --transport http fortrip https://mcp.fortrip.ai/
 ```
 
 ## Or run it locally with the Fortrip CLI
@@ -61,4 +61,4 @@ If you used `fortrip-mcp`, replace `["-y", "fortrip-mcp"]` with
 `["-y", "fortrip", "mcp"]` in your client's configuration.
 
 More: the [CLI and MCP server documentation](https://github.com/FortripEngineering/fortrip/tree/main/packages/cli#readme)
-and [fortrip.ai/agents/mcp](https://fortrip.ai/agents/mcp).
+and [docs.fortrip.ai/mcp](https://docs.fortrip.ai/mcp).
